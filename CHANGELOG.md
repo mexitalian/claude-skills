@@ -2,6 +2,11 @@
 
 All notable changes to obsidian-vault-kit. Versions follow [semantic versioning](https://semver.org): a new major number means something you rely on changed.
 
+## 1.4.0 (2026-12-08)
+- **New:** `quadrant-chart` places items on two axes (2x2, positioning map, decision matrix). A Mermaid `quadrantChart` block is the source of truth; `scripts/quadrant_svg.py` generates a theme-aware SVG with hover tooltips from it, and `scripts/preview.py` renders it to PNG for a check.
+- **New:** `obsidian-hover-snippet` checks a vault for the CSS snippet the tooltips need, installs it if missing, and explains how to switch it on.
+- **New:** tests for `quadrant_svg.py`, including a check that the script's stylesheet and the snippet skill's copy stay identical.
+
 ## 1.3.0 (2026-11-25)
 - **Changed:** `obsidian-task-system` gives every dated task `#cal` by default. Before creating an event, the sync now looks for an existing unmanaged event for the same task (target and primary calendar, same day ±1) and adopts it by appending the `obsidian-task:` marker, instead of creating a duplicate. Unclear matches are asked about.
 - **New:** a fallback for assigning `🆔 cal-` ids by hand when the script can't run.
