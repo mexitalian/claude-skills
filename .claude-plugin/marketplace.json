@@ -10,6 +10,11 @@
       "name": "obsidian-vault-kit",
       "source": "./plugins/obsidian-vault-kit",
       "description": "Run your life admin, tech fixes, projects and study in Obsidian with Claude: Tasks conventions with #cal sync to Google Calendar, a casebook for processes and what you learn about how systems work, low-stress study notes with computed reviews, and online-course capture."
+    },
+    {
+      "name": "career-kit",
+      "source": "./plugins/career-kit",
+      "description": "Reflective, whole-life career work with Claude in an Obsidian vault: a dry run of holistic and career-direction coaching before you meet a human coach, with a versioned Direction Brief that later runs can revise."
     }
   ]
 }

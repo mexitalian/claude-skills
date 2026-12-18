@@ -9,7 +9,7 @@ import pytest
 
 from conftest import ROOT, SKILLS, audit, write
 
-SKILL_DIRS = sorted(glob.glob(os.path.join(SKILLS, "*")))
+SKILL_DIRS = sorted(glob.glob(os.path.join(ROOT, "plugins", "*", "skills", "*")))
 
 
 def frontmatter(path):
@@ -25,6 +25,22 @@ def test_manifests_parse_and_agree():
     plugin = json.load(open(os.path.join(ROOT, "plugins", "obsidian-vault-kit", ".claude-plugin", "plugin.json"), encoding="utf-8"))
     assert market["plugins"][0]["name"] == plugin["name"] == "obsidian-vault-kit"
     assert re.fullmatch(r"\d+\.\d+\.\d+", plugin["version"])
+
+
+def test_every_plugin_is_in_the_marketplace():
+    market = json.load(open(os.path.join(ROOT, ".claude-plugin", "marketplace.json"), encoding="utf-8"))
+    listed = {p["name"]: p["source"] for p in market["plugins"]}
+    for manifest in glob.glob(os.path.join(ROOT, "plugins", "*", ".claude-plugin", "plugin.json")):
+        plugin = json.load(open(manifest, encoding="utf-8"))
+        folder = os.path.basename(os.path.dirname(os.path.dirname(manifest)))
+        assert listed.get(plugin["name"]) == "./plugins/" + folder
+        assert re.fullmatch(r"\d+\.\d+\.\d+", plugin["version"])
+
+
+def test_career_kit_version_matches_its_changelog():
+    plugin = json.load(open(os.path.join(ROOT, "plugins", "career-kit", ".claude-plugin", "plugin.json"), encoding="utf-8"))
+    changelog = open(os.path.join(ROOT, "plugins", "career-kit", "CHANGELOG.md"), encoding="utf-8").read()
+    assert "## %s" % plugin["version"] in changelog
 
 
 def test_plugin_version_matches_changelog():

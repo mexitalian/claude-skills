@@ -13,6 +13,13 @@ Four Claude skills for running the slow, many-step parts of life in an [Obsidian
 
 They work alone or together. A case's deadline becomes a `#cal` task on your calendar, and a learning you keep forgetting can get recall cards.
 
+## Also in this marketplace: career-kit
+| Skill | Use it for |
+|---|---|
+| **career-reflect** | A dry run of reflective, whole-life career coaching (holistic, then career-direction) before you meet a human coach. Three modes: a structured arc, a free-flowing "talk it out" mode that parks tangents, and a revisit. Everything lands in a versioned Direction Brief in your vault, where every item is tagged tentative, leaning or settled, so later runs can change it. Optional visual tools: value circles canvas, weighted option grid with a totals script, decision trees. |
+
+It draws on ideas from Andreas Hirschi's free [Whole-Life Career Design](https://www.andreashirschi.org/course) workbook, summarised in its own words with page references. None of his text is included: download your own copy under his terms. Not yet tested in a real session (0.1.0).
+
 ## Example: a casebook case
 ```markdown
 # Register new address
@@ -40,6 +47,7 @@ Tell Claude what happened ("the letter came, they want one more form") and it up
 ```bash
 claude plugin marketplace add mexitalian/claude-skills
 claude plugin install obsidian-vault-kit@mexitalian
+claude plugin install career-kit@mexitalian   # optional
 ```
 
 ### Claude app (claude.ai, desktop)
