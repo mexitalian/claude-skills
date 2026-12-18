@@ -1,0 +1,19 @@
+{
+  "name": "career-kit",
+  "version": "0.1.0",
+  "description": "Reflective, whole-life career work with Claude in an Obsidian vault: a dry run of holistic and career-direction coaching before you meet a human coach, with a versioned Direction Brief that later runs can revise.",
+  "author": {
+    "name": "mexitalian",
+    "url": "https://github.com/mexitalian"
+  },
+  "license": "MIT",
+  "keywords": [
+    "career",
+    "coaching",
+    "reflection",
+    "values",
+    "obsidian"
+  ],
+  "homepage": "https://github.com/mexitalian/claude-skills",
+  "repository": "https://github.com/mexitalian/claude-skills"
+}

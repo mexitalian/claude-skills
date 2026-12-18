@@ -1,0 +1,176 @@
+{
+ "nodes": [
+  {
+   "id": "4dd51533f2ea69b8",
+   "type": "group",
+   "x": 0,
+   "y": 90,
+   "width": 400,
+   "height": 290,
+   "label": "Work and projects",
+   "color": "5"
+  },
+  {
+   "id": "27aed832e51a2026",
+   "type": "text",
+   "x": 20,
+   "y": 130,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "a7d151b1a5740e3a",
+   "type": "group",
+   "x": 440,
+   "y": 90,
+   "width": 400,
+   "height": 290,
+   "label": "Family and partnership",
+   "color": "5"
+  },
+  {
+   "id": "fc462812da9038ed",
+   "type": "text",
+   "x": 460,
+   "y": 130,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "a860c19ca6c76a6a",
+   "type": "group",
+   "x": 880,
+   "y": 90,
+   "width": 400,
+   "height": 290,
+   "label": "Friends and community",
+   "color": "5"
+  },
+  {
+   "id": "c10d655fe47cb2f5",
+   "type": "text",
+   "x": 900,
+   "y": 130,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "03e7b06048219756",
+   "type": "group",
+   "x": 0,
+   "y": 420,
+   "width": 400,
+   "height": 290,
+   "label": "Health and energy",
+   "color": "5"
+  },
+  {
+   "id": "51c956434dfb76c1",
+   "type": "text",
+   "x": 20,
+   "y": 460,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "10ae4445f178146d",
+   "type": "group",
+   "x": 440,
+   "y": 420,
+   "width": 400,
+   "height": 290,
+   "label": "Learning and growth",
+   "color": "5"
+  },
+  {
+   "id": "a3c9ede304bc8079",
+   "type": "text",
+   "x": 460,
+   "y": 460,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "2efd6b05a6e2b983",
+   "type": "group",
+   "x": 880,
+   "y": 420,
+   "width": 400,
+   "height": 290,
+   "label": "Rest and play",
+   "color": "5"
+  },
+  {
+   "id": "332c25ea6136e1af",
+   "type": "text",
+   "x": 900,
+   "y": 460,
+   "width": 360,
+   "height": 230,
+   "text": "**How big now / how big I want:** _ / 5 · _ / 5\n\n**Values here (3 to 6):**\n- \n- \n- "
+  },
+  {
+   "id": "4c0f40e1b4b3100f",
+   "type": "text",
+   "x": 0,
+   "y": -10,
+   "width": 1280,
+   "height": 90,
+   "text": "# 🔵 Value circles\nA blank board for the Value-Circle exercise. Follow the steps and reflection questions in your own copy of the exercise PDF; this board only gives you boxes to rename and arrows to draw."
+  },
+  {
+   "id": "0191809505dbdbb0",
+   "type": "text",
+   "x": 1320,
+   "y": 90,
+   "width": 360,
+   "height": 250,
+   "color": "6",
+   "text": "**Legend**\n🟢 green arrow = synergy (supports)\n🔴 red arrow = conflict (hinders)\n\nTip: drag from the dot on a box edge to another box. Click an arrow to colour it and add a label.\n\nBased on the Value-Circle exercise by Andreas Hirschi (personal use). [[03_Value_Circle_Exercise.pdf]]"
+  },
+  {
+   "id": "ded51bdee6168a77",
+   "type": "text",
+   "x": 0,
+   "y": 770,
+   "width": 1280,
+   "height": 300,
+   "text": "## Reflection\nAnswer the exercise's reflection questions from your own copy here.\n\n**Notes:** "
+  },
+  {
+   "id": "ae8dfa0340eef78f",
+   "type": "text",
+   "x": 0,
+   "y": 1100,
+   "width": 1280,
+   "height": 190,
+   "color": "4",
+   "text": "## Next step\n**Goal:** \n**Check-in date:** "
+  }
+ ],
+ "edges": [
+  {
+   "id": "9eba3f219e265c29",
+   "fromNode": "27aed832e51a2026",
+   "fromSide": "right",
+   "toNode": "fc462812da9038ed",
+   "toSide": "left",
+   "color": "1",
+   "label": "example clash: edit or delete"
+  },
+  {
+   "id": "44687edbb1bfeca1",
+   "fromNode": "fc462812da9038ed",
+   "fromSide": "right",
+   "toNode": "c10d655fe47cb2f5",
+   "toSide": "left",
+   "color": "4",
+   "label": "example synergy: edit or delete"
+  }
+ ]
+}
